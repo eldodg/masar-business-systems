@@ -1,0 +1,581 @@
+/* ============================================================
+   مسار الأعمال الذكي — نصوص الواجهة الديناميكية
+   Masar Business Systems — dynamic interface strings
+   ============================================================ */
+window.MASAR_I18N = {
+  ar: {
+    meta: {
+      home: {
+        title: "مسار الأعمال الذكي | أنظمة ويب وأتمتة استقبال العملاء",
+        desc: "نصمّم صفحات هبوط ثنائية اللغة، وكلاء استقبال وتسجيل أذكياء، وربطًا محكمًا بالبيانات والإشعارات الفورية لرواد الأعمال والمراكز التعليمية في جميع أنحاء العالم."
+      },
+      about: {
+        title: "من نحن | مسار الأعمال الذكي",
+        desc: "استوديو رقمي متخصص في هندسة الواجهات، تنظيم البيانات، وبناء وكلاء الاستقبال للمؤسسات التعليمية والأعمال في جميع أنحاء العالم."
+      },
+      services: {
+        title: "الخدمات والحلول | مسار الأعمال الذكي",
+        desc: "صفحات هبوط ثنائية اللغة، وكيل استقبال وتسجيل ذكي، تنظيم قواعد البيانات والنماذج، ونماذج أولية MVP جاهزة للاختبار."
+      },
+      pricing: {
+        title: "الباقات والأسعار | مسار الأعمال الذكي",
+        desc: "باقات واضحة بالدولار الأمريكي: الانطلاقة، النمو، والمتكاملة. نطاق محدد، مدة تنفيذ معلنة، وآلية دفع مرحلية."
+      },
+      demo: {
+        title: "جرّب الوكيل الذكي | مسار الأعمال الذكي",
+        desc: "جرّب وكيل الاستقبال والتسجيل الآن: اختر البرنامج أو الخدمة، أدخل بياناتك، واحصل على ملخص فوري ورقم مرجع للطلب."
+      },
+      legal: {
+        title: "الشروط والأحكام وسياسة الخصوصية | مسار الأعمال الذكي",
+        desc: "شروط واضحة للتعاقد والتسليم والدفع والملكية الفكرية، وسياسة خصوصية مفصلة لبيانات الطلاب والعملاء."
+      },
+      contact: {
+        title: "تواصل معنا | مسار الأعمال الذكي",
+        desc: "أرسل طلبك مباشرة أو تواصل عبر واتساب. نستهدف الرد خلال يوم عمل واحد ونخدم العملاء في جميع أنحاء العالم عن بُعد."
+      }
+    },
+
+    brand: {
+      name: "مسار الأعمال الذكي",
+      sub: "MASAR BUSINESS SYSTEMS",
+      homeLabel: "مسار الأعمال الذكي — الصفحة الرئيسية"
+    },
+
+    nav: {
+      home: "الرئيسية",
+      services: "الخدمات",
+      pricing: "الباقات",
+      agent: "الوكيل الذكي",
+      about: "من نحن",
+      contact: "تواصل معنا",
+      menuOpen: "فتح القائمة",
+      menuClose: "إغلاق القائمة",
+      language: "تغيير اللغة",
+      skip: "تخطَّ إلى المحتوى الرئيسي",
+      mainLabel: "القائمة الرئيسية",
+      mobileLabel: "قائمة الجوال",
+      consult: "احجز استشارة",
+      agentBadge: "جديد"
+    },
+
+    common: {
+      startAgent: "ابدأ عبر الوكيل الذكي",
+      bookCall: "احجز استشارة",
+      viewPricing: "استعرض الباقات",
+      requestDemo: "اطلب عرض ديمو",
+      whatsapp: "تواصل عبر واتساب",
+      from: "من",
+      currency: "$",
+      duration: "مدة التنفيذ",
+      mostPopular: "الأكثر اختيارًا",
+      packageCta: "اختر هذه الباقة",
+      learnMore: "اعرف المزيد",
+      serviceDetails: "تفاصيل الخدمة",
+      packagesLink: "قارن الباقات وتفاصيل الدفع",
+      replyTime: "نستهدف الرد خلال يوم عمل واحد",
+      send: "إرسال",
+      sending: "جارٍ الإرسال…",
+      retry: "إعادة المحاولة"
+    },
+
+    footer: {
+      tagline: "أنظمة ويب وأتمتة استقبال مبنية بهندسة دقيقة، لرواد الأعمال والمؤسسات التعليمية في جميع أنحاء العالم.",
+      quickTitle: "روابط سريعة",
+      servicesTitle: "القدرات الأساسية",
+      contactTitle: "تواصل مباشر",
+      rights: "جميع الحقوق محفوظة.",
+      privacy: "سياسة الخصوصية",
+      terms: "الشروط والأحكام",
+      madeIn: "مصمَّم بعناية لخدمة الأعمال عن بُعد",
+      socialLabel: "روابط التواصل الاجتماعي"
+    },
+
+    cta: {
+      eyebrow: "الخطوة التالية",
+      title: "جاهز لتحويل الطلبات إلى نظام يعمل؟",
+      lead: "جلسة قصيرة نفهم فيها احتياجك، ونحدد لك أنسب باقة ونطاق عمل واضح — دون التزام.",
+      primary: "احجز استشارة",
+      secondary: "جرّب الوكيل الذكي",
+      point1: "استشارة أولية 20 دقيقة",
+      point2: "نطاق عمل مكتوب قبل الدفع",
+      point3: "بدون التزام أو عقود طويلة"
+    },
+
+    pricing: {
+      currency: "$",
+      from: "من",
+      durationLabel: "مدة التنفيذ",
+      bestFor: "الأنسب لـ",
+      includes: "ماذا تشمل؟",
+      once: "قيمة المشروع",
+      cta: "اختر هذه الباقة",
+      badge: "الأكثر اختيارًا",
+      note: "الأسعار التشجيعية بالدولار الأمريكي ($)، وتُثبَّت في عرض مكتوب قبل بدء العمل. لا تشمل أي رسوم حكومية أو اشتراكات خارجية (مثل النطاق أو الاستضافة) إن وجدت."
+    },
+
+    serviceNames: {
+      landing: "صفحات هبوط وواجهات ثنائية اللغة",
+      agent: "وكيل استقبال وتسجيل ذكي",
+      data: "تنظيم البيانات والنماذج",
+      mvp: "نموذج أولي MVP"
+    },
+
+    topics: {
+      "package-launch": "باقة الانطلاقة ($79)",
+      "package-growth": "باقة النمو ($179)",
+      "package-integrated": "الباقة المتكاملة (من $349)",
+      "service-landing": "صفحة هبوط ثنائية اللغة",
+      "service-agent": "وكيل استقبال وتسجيل ذكي",
+      "service-data": "تنظيم بيانات ونماذج وربط برمجي",
+      "service-mvp": "نموذج أولي MVP",
+      "demo-request": "طلب عرض ديمو",
+      general: "استفسار عام"
+    },
+
+    wa: {
+      float: "تواصل معنا عبر واتساب",
+      generic: "مرحبًا، أود الاستفسار عن خدمات مسار الأعمال الذكي.",
+      priceAsk: "مرحبًا، أود معرفة تفاصيل باقة {package}."
+    },
+
+    contactUi: {
+      selectPlaceholder: "اختر الباقة أو الخدمة",
+      nameLabel: "الاسم الكامل",
+      phoneLabel: "رقم الواتساب",
+      emailLabel: "البريد الإلكتروني",
+      topicLabel: "الباقة أو الخدمة المطلوبة",
+      messageLabel: "تفاصيل الطلب (اختياري)",
+      namePlaceholder: "مثال: أحمد الحارثي",
+      phonePlaceholder: "+20 111 xxx xxxx",
+      emailPlaceholder: "name@example.com",
+      messagePlaceholder: "أخبرنا عن مشروعك، جمهورك، والنتيجة التي تريد الوصول إليها…",
+      consentBefore: "أوافق على",
+      consentLink: "سياسة الخصوصية",
+      consentAfter: "واستخدام بياناتي للتواصل بشأن هذا الطلب.",
+      submit: "أرسل الطلب",
+      submitting: "جارٍ إرسال الطلب…",
+      requiredNote: "الحقول المعلَّمة بـ * مطلوبة.",
+      errors: {
+        name: "يرجى كتابة الاسم الكامل (حرفان على الأقل).",
+        phone: "يرجى إدخال رقم واتساب صحيح مع رمز الدولة (8–15 رقمًا).",
+        email: "يرجى إدخال بريد إلكتروني صحيح.",
+        topic: "يرجى اختيار الباقة أو الخدمة المطلوبة.",
+        consent: "يرجى الموافقة على سياسة الخصوصية قبل الإرسال.",
+        generic: "تعذّر إرسال الطلب. يرجى المحاولة مرة أخرى.",
+        network: "تعذّر الاتصال بنظام التسجيل. تحقق من اتصالك بالإنترنت ثم أعد المحاولة، أو أرسل طلبك عبر واتساب.",
+        timeout: "استغرق الإرسال وقتًا أطول من المتوقع. يرجى إعادة المحاولة أو الإرسال عبر واتساب.",
+        validation: "راجع البيانات المدخلة: هناك حقل غير مكتمل أو غير صحيح.",
+        rateLimit: "أُرسل طلب بهذا الرقم قبل قليل. يرجى الانتظار بضع ثوانٍ ثم المحاولة مرة أخرى."
+      },
+      successTitle: "وصل طلبك… وشكرًا لثقتك.",
+      successText: "سجلنا تفاصيل طلبك برقم مرجع خاص. سنراجعها ونتواصل معك عبر واتساب أو البريد خلال يوم عمل واحد.",
+      refLabel: "رقم المرجع",
+      nextTitle: "ماذا بعد؟",
+      next1: "مراجعة طلبك وتحديد النطاق المناسب.",
+      next2: "التواصل معك لتأكيد التفاصيل أو حجز الاستشارة.",
+      next3: "إرسال عرض مكتوب واضح قبل أي دفعة.",
+      whatsappSend: "أرسل نسخة الطلب عبر واتساب",
+      newRequest: "إرسال طلب آخر",
+      demoNote: "هذه نسخة تجريبية غير مرتبطة بنظام التسجيل بعد. طلبك محفوظ في متصفحك فقط؛ استخدم زر واتساب لإرساله إلينا.",
+      partialAlert: "تم حفظ الطلب، لكن تعذّر إرسال أحد الإشعارات الداخلية. أرسل نسخة عبر واتساب لضمان وصولها سريعًا.",
+      errorTitle: "لم نتمكن من إرسال الطلب",
+      waFallback: "إرسال الطلب عبر واتساب بدلًا من ذلك"
+    },
+
+    agent: {
+      nameFallback: "وكيل مسار",
+      online: "متصل الآن · يرد فورًا",
+      headerTitle: "وكيل الاستقبال والتسجيل",
+      headerSub: "6 خطوات قصيرة · أقل من دقيقة",
+      progressLabel: "تقدّم التسجيل",
+      demoNotice: "مساحة تجريبية: يمكنك تجربة الوكيل بحرية. لا تُدخل بيانات حقيقية حساسة؛ وعند عدم ربط نظام التسجيل تُحفظ الطلبات في متصفحك فقط.",
+      greeting: "أهلًا بك في مسار! أنا وكيل الاستقبال الذكي. سأرشدك خلال خطوات قصيرة لتسجيل طلبك بشكل منظم. لنبدأ: ما نوع طلبك؟",
+      q: {
+        intent: "اختر نوع الطلب من الخيارات أدناه.",
+        program: "اختيار موفق. أي برنامج أو خدمة تهمّك تحديدًا؟",
+        name: "ممتاز. ما اسمك الكامل؟",
+        phone: "شكرًا لك. ما رقم الواتساب الذي نتواصل معك عبره؟ اكتبه مع رمز الدولة.",
+        email: "دوّنت الرقم. ما بريدك الإلكتروني لإرسال التأكيد والتفاصيل؟",
+        notes: "هل هناك تفاصيل إضافية تحب أن نعرفها؟ يمكنك كتابتها أو تخطي هذه الخطوة.",
+        consent: "وصلنا إلى الخطوة الأخيرة. راجع الملخص الظاهر بجانبك، ثم وافق على سياسة الخصوصية وأكّد الإرسال.",
+        done: "تم تسجيل طلبك بنجاح! احتفظ برقم المرجع للمتابعة، ويمكنك إرسال نسخة عبر واتساب الآن."
+      },
+      intents: {
+        training: "تسجيل في برنامج تدريبي",
+        service: "طلب خدمة رقمية",
+        other: "استفسار أو موضوع آخر"
+      },
+      intentHints: {
+        training: "دورات، برامج، مسارات طلابية",
+        service: "موقع، وكيل ذكي، أتمتة",
+        other: "أسعار، شراكة، استفسار عام"
+      },
+      programs: {
+        "short-course": "دورة تدريبية قصيرة",
+        "professional-program": "برنامج تدريبي احترافي",
+        "student-track": "مسار تأسيسي للطلاب",
+        "education-consult": "استشارة تعليمية",
+        landing: "صفحة هبوط ثنائية اللغة",
+        agent: "وكيل استقبال وتسجيل ذكي",
+        data: "تنظيم البيانات والنماذج",
+        mvp: "نموذج أولي MVP",
+        integrated: "باقة متكاملة مخصصة",
+        pricing: "استفسار عن الأسعار والباقات",
+        partnership: "شراكة أو تعاون",
+        general: "استفسار عام"
+      },
+      placeholders: {
+        name: "اكتب اسمك الكامل",
+        phone: "+20 111 xxx xxxx",
+        email: "name@example.com",
+        notes: "مثال: أرغب في معرفة المواعيد والرسوم، أو لدي متطلبات خاصة…"
+      },
+      skipNotes: "لا توجد ملاحظات",
+      consentBefore: "أوافق على",
+      consentLink: "سياسة الخصوصية",
+      consentAfter: "ومعالجة بياناتي للتواصل بشأن هذا الطلب.",
+      submit: "تأكيد وإرسال الطلب",
+      sending: "جارٍ إرسال الطلب وتسجيله…",
+      typing: "الوكيل يكتب…",
+      chooseHint: "اختر أحد الخيارات أعلاه للمتابعة",
+      errors: {
+        name: "يرجى كتابة الاسم الكامل (حرفان على الأقل).",
+        phone: "يرجى إدخال رقم واتساب صحيح مع رمز الدولة (8–15 رقمًا).",
+        email: "يرجى إدخال بريد إلكتروني صحيح.",
+        notes: "الملاحظات طويلة جدًا. يرجى اختصارها إلى 800 حرف كحد أقصى.",
+        consent: "يرجى الموافقة على سياسة الخصوصية قبل الإرسال.",
+        generic: "تعذّر إرسال الطلب. يرجى المحاولة مرة أخرى.",
+        network: "تعذّر الاتصال بنظام التسجيل. تحقق من اتصالك ثم أعد المحاولة، أو أرسل طلبك عبر واتساب.",
+        timeout: "استغرق الإرسال وقتًا أطول من المتوقع. يرجى إعادة المحاولة أو الإرسال عبر واتساب.",
+        validation: "راجع البيانات المدخلة: هناك حقل غير مكتمل أو غير صحيح.",
+        rateLimit: "أُرسل طلب بهذا الرقم قبل قليل. يرجى الانتظار بضع ثوانٍ ثم المحاولة مرة أخرى."
+      },
+      ticket: {
+        title: "ملخص الطلب",
+        live: "تحديث فوري",
+        statusFilling: "قيد التعبئة",
+        statusSending: "جارٍ الإرسال",
+        statusSubmitted: "تم الإرسال",
+        statusDemo: "تم الحفظ تجريبيًا",
+        statusError: "يحتاج إعادة محاولة",
+        ref: "رقم المرجع",
+        requestType: "نوع الطلب",
+        program: "البرنامج / الخدمة",
+        name: "الاسم الكامل",
+        phone: "الهاتف / واتساب",
+        email: "البريد الإلكتروني",
+        notes: "ملاحظات",
+        language: "لغة الطلب",
+        empty: "—",
+        alertsTitle: "مسار الإشعارات",
+        sheets: "Google Sheets",
+        alertEmail: "البريد",
+        telegram: "تيليجرام",
+        waiting: "بانتظار الإرسال",
+        sent: "تم",
+        failed: "تعذّر",
+        skipped: "غير مفعّل",
+        demo: "تجريبي",
+        secure: "بياناتك تُستخدم فقط للتواصل بشأن هذا الطلب."
+      },
+      success: "تم تسجيل طلبك بنجاح!",
+      successRef: "رقم المرجع: {ref}",
+      successDemo: "وضع تجريبي: لم يُربط نظام التسجيل بعد، لذلك حُفظ الطلب في متصفحك فقط. أرسل نسخة عبر واتساب لإيصاله إلينا.",
+      successNext: "سنراجع الطلب ونتواصل معك عبر واتساب أو البريد.",
+      doneTitle: "طلبك جاهز",
+      openWhatsApp: "أرسل نسخة عبر واتساب",
+      newRequest: "بدء طلب جديد",
+      viewPricing: "استعرض الباقات",
+      langAr: "العربية",
+      langEn: "English"
+    }
+  },
+
+  en: {
+    meta: {
+      home: {
+        title: "Masar Business Systems | Bilingual web systems & smart intake automation",
+        desc: "We build bilingual landing pages, smart intake and registration agents, and reliable data and instant-alert automations for businesses and education centres worldwide."
+      },
+      about: {
+        title: "About Us | Masar Business Systems",
+        desc: "A digital studio focused on interface engineering, organised data, and intake agents for education institutions and businesses worldwide."
+      },
+      services: {
+        title: "Services & Solutions | Masar Business Systems",
+        desc: "Bilingual landing pages, smart intake and registration agents, database and form organisation, and test-ready MVPs."
+      },
+      pricing: {
+        title: "Pricing & Packages | Masar Business Systems",
+        desc: "Clear packages in US Dollars: Launch, Growth, and Integrated. Defined scope, published timelines, and milestone payments."
+      },
+      demo: {
+        title: "Try the Smart Agent | Masar Business Systems",
+        desc: "Try our intake agent now: pick a programme or service, enter your details, and get an instant summary and reference number."
+      },
+      legal: {
+        title: "Terms & Conditions and Privacy Policy | Masar Business Systems",
+        desc: "Clear terms for scope, delivery, payment, and intellectual property, plus a detailed privacy policy for student and customer data."
+      },
+      contact: {
+        title: "Contact Us | Masar Business Systems",
+        desc: "Send your request directly or reach us on WhatsApp. We aim to reply within one business day and serve clients worldwide remotely."
+      }
+    },
+
+    brand: {
+      name: "Masar Business Systems",
+      sub: "SMART SYSTEMS STUDIO",
+      homeLabel: "Masar Business Systems — Home"
+    },
+
+    nav: {
+      home: "Home",
+      services: "Services",
+      pricing: "Pricing",
+      agent: "Smart Agent",
+      about: "About",
+      contact: "Contact",
+      menuOpen: "Open menu",
+      menuClose: "Close menu",
+      language: "Change language",
+      skip: "Skip to main content",
+      mainLabel: "Main menu",
+      mobileLabel: "Mobile menu",
+      consult: "Book a call",
+      agentBadge: "New"
+    },
+
+    common: {
+      startAgent: "Start with the smart agent",
+      bookCall: "Book a call",
+      viewPricing: "View packages",
+      requestDemo: "Request a demo",
+      whatsapp: "Chat on WhatsApp",
+      from: "From",
+      currency: "$",
+      duration: "Delivery time",
+      mostPopular: "Most popular",
+      packageCta: "Choose this package",
+      learnMore: "Learn more",
+      serviceDetails: "Service details",
+      packagesLink: "Compare packages and payment terms",
+      replyTime: "We aim to reply within one business day",
+      send: "Send",
+      sending: "Sending…",
+      retry: "Try again"
+    },
+
+    footer: {
+      tagline: "Web systems and intake automation built with careful engineering, for businesses and education institutions worldwide.",
+      quickTitle: "Quick links",
+      servicesTitle: "Core capabilities",
+      contactTitle: "Direct contact",
+      rights: "All rights reserved.",
+      privacy: "Privacy Policy",
+      terms: "Terms & Conditions",
+      madeIn: "Crafted for remote business delivery",
+      socialLabel: "Social links"
+    },
+
+    cta: {
+      eyebrow: "Next step",
+      title: "Ready to turn enquiries into a system that works?",
+      lead: "A short call to understand your needs and recommend the right package with a clear scope — no obligation.",
+      primary: "Book a call",
+      secondary: "Try the smart agent",
+      point1: "A 20-minute discovery call",
+      point2: "A written scope before you pay",
+      point3: "No obligation and no long contracts"
+    },
+
+    pricing: {
+      currency: "$",
+      from: "From",
+      durationLabel: "Delivery time",
+      bestFor: "Best for",
+      includes: "What is included?",
+      once: "project fee",
+      cta: "Choose this package",
+      badge: "Most popular",
+      note: "Introductory prices are in US Dollars ($) and are fixed in a written proposal before work starts. They exclude any government fees or third-party subscriptions (such as domain or hosting), if applicable."
+    },
+
+    serviceNames: {
+      landing: "Bilingual landing pages & interfaces",
+      agent: "Smart intake & registration agent",
+      data: "Data & form organisation",
+      mvp: "Interactive MVP"
+    },
+
+    topics: {
+      "package-launch": "Launch package ($79)",
+      "package-growth": "Growth package ($179)",
+      "package-integrated": "Integrated package (from $349)",
+      "service-landing": "Bilingual landing page",
+      "service-agent": "Smart intake & registration agent",
+      "service-data": "Data, forms & automation setup",
+      "service-mvp": "Interactive MVP",
+      "demo-request": "Request a demo",
+      general: "General enquiry"
+    },
+
+    wa: {
+      float: "Chat with us on WhatsApp",
+      generic: "Hello, I would like to know more about Masar Business Systems services.",
+      priceAsk: "Hello, I would like details about the {package} package."
+    },
+
+    contactUi: {
+      selectPlaceholder: "Select a package or service",
+      nameLabel: "Full name",
+      phoneLabel: "WhatsApp number",
+      emailLabel: "Email address",
+      topicLabel: "Package or service needed",
+      messageLabel: "Request details (optional)",
+      namePlaceholder: "e.g. Ahmed Al Harthy",
+      phonePlaceholder: "+20 111 xxx xxxx",
+      emailPlaceholder: "name@example.com",
+      messagePlaceholder: "Tell us about your project, your audience, and the outcome you want…",
+      consentBefore: "I agree to the",
+      consentLink: "Privacy Policy",
+      consentAfter: "and to the use of my data to respond to this request.",
+      submit: "Send request",
+      submitting: "Sending request…",
+      requiredNote: "Fields marked * are required.",
+      errors: {
+        name: "Please enter your full name (at least 2 characters).",
+        phone: "Please enter a valid WhatsApp number with country code (8–15 digits).",
+        email: "Please enter a valid email address.",
+        topic: "Please choose a package or service.",
+        consent: "Please agree to the Privacy Policy before sending.",
+        generic: "We could not send your request. Please try again.",
+        network: "We could not reach the registration system. Check your connection and try again, or send your request on WhatsApp.",
+        timeout: "Sending took longer than expected. Please try again or send your request on WhatsApp.",
+        validation: "Please check your details: one field is missing or invalid.",
+        rateLimit: "A request from this number was sent moments ago. Please wait a few seconds and try again."
+      },
+      successTitle: "Your request is in. Thank you.",
+      successText: "We have recorded your request with its own reference number. We will review it and contact you on WhatsApp or by email, usually within one business day.",
+      refLabel: "Reference number",
+      nextTitle: "What happens next?",
+      next1: "We review your request and define the right scope.",
+      next2: "We contact you to confirm details or book the call.",
+      next3: "You receive a clear written proposal before any payment.",
+      whatsappSend: "Send a copy on WhatsApp",
+      newRequest: "Send another request",
+      demoNote: "This preview is not yet connected to the registration system. Your request is saved in your browser only; use the WhatsApp button to send it to us.",
+      partialAlert: "Your request was saved, but one internal alert failed. Send a copy on WhatsApp to make sure it reaches us quickly.",
+      errorTitle: "We could not send your request",
+      waFallback: "Send the request on WhatsApp instead"
+    },
+
+    agent: {
+      nameFallback: "Masar Agent",
+      online: "Online now · replies instantly",
+      headerTitle: "Intake & registration agent",
+      headerSub: "6 short steps · under a minute",
+      progressLabel: "Registration progress",
+      demoNotice: "Demo space: try the agent freely. Please do not enter sensitive real data; when the registration system is not connected, requests are saved in your browser only.",
+      greeting: "Welcome to Masar! I am the smart intake agent. I will guide you through a few short steps to register your request properly. First: what kind of request do you have?",
+      q: {
+        intent: "Pick the request type below.",
+        program: "Great choice. Which programme or service do you need?",
+        name: "Excellent. What is your full name?",
+        phone: "Thank you. Which WhatsApp number should we use to contact you? Include the country code.",
+        email: "Number noted. What email address should receive confirmation and details?",
+        notes: "Is there anything else we should know? Type it below, or skip this step.",
+        consent: "Last step. Review the summary beside you, then agree to the Privacy Policy and confirm sending.",
+        done: "Your request has been registered. Keep the reference number for follow-up, and send a copy on WhatsApp now if you wish."
+      },
+      intents: {
+        training: "Register for a training programme",
+        service: "Request a digital service",
+        other: "Another question or topic"
+      },
+      intentHints: {
+        training: "Courses, programmes, student tracks",
+        service: "Website, smart agent, automation",
+        other: "Pricing, partnership, general enquiry"
+      },
+      programs: {
+        "short-course": "Short training course",
+        "professional-program": "Professional training programme",
+        "student-track": "Foundation track for students",
+        "education-consult": "Education consultation",
+        landing: "Bilingual landing page",
+        agent: "Smart intake & registration agent",
+        data: "Data & forms setup",
+        mvp: "Interactive MVP",
+        integrated: "Custom integrated package",
+        pricing: "Pricing & packages question",
+        partnership: "Partnership or collaboration",
+        general: "General enquiry"
+      },
+      placeholders: {
+        name: "Enter your full name",
+        phone: "+20 111 xxx xxxx",
+        email: "name@example.com",
+        notes: "e.g. I want to know dates and fees, or I have specific requirements…"
+      },
+      skipNotes: "No notes",
+      consentBefore: "I agree to the",
+      consentLink: "Privacy Policy",
+      consentAfter: "and to the processing of my data to respond to this request.",
+      submit: "Confirm and send request",
+      sending: "Sending and registering your request…",
+      typing: "Agent is typing…",
+      chooseHint: "Pick one of the options above to continue",
+      errors: {
+        name: "Please enter your full name (at least 2 characters).",
+        phone: "Please enter a valid WhatsApp number with country code (8–15 digits).",
+        email: "Please enter a valid email address.",
+        notes: "Your notes are too long. Please keep them under 800 characters.",
+        consent: "Please agree to the Privacy Policy before sending.",
+        generic: "We could not send your request. Please try again.",
+        network: "We could not reach the registration system. Check your connection and try again, or send your request on WhatsApp.",
+        timeout: "Sending took longer than expected. Please try again or send your request on WhatsApp.",
+        validation: "Please check your details: one field is missing or invalid.",
+        rateLimit: "A request from this number was sent moments ago. Please wait a few seconds and try again."
+      },
+      ticket: {
+        title: "Request summary",
+        live: "Live update",
+        statusFilling: "In progress",
+        statusSending: "Sending",
+        statusSubmitted: "Submitted",
+        statusDemo: "Saved in demo mode",
+        statusError: "Needs a retry",
+        ref: "Reference",
+        requestType: "Request type",
+        program: "Programme / service",
+        name: "Full name",
+        phone: "Phone / WhatsApp",
+        email: "Email",
+        notes: "Notes",
+        language: "Request language",
+        empty: "—",
+        alertsTitle: "Alert pipeline",
+        sheets: "Google Sheets",
+        alertEmail: "Email",
+        telegram: "Telegram",
+        waiting: "Waiting to send",
+        sent: "Done",
+        failed: "Failed",
+        skipped: "Not active",
+        demo: "Demo",
+        secure: "Your data is used only to respond to this request."
+      },
+      success: "Your request has been registered.",
+      successRef: "Reference number: {ref}",
+      successDemo: "Demo mode: the registration system is not connected yet, so this request is saved in your browser only. Send a copy on WhatsApp so it reaches us.",
+      successNext: "We will review it and contact you on WhatsApp or by email.",
+      doneTitle: "Your request is ready",
+      openWhatsApp: "Send a copy on WhatsApp",
+      newRequest: "Start a new request",
+      viewPricing: "View packages",
+      langAr: "العربية",
+      langEn: "English"
+    }
+  }
+};

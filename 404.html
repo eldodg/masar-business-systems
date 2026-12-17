@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-lang="ar">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="meta.404.title">404 — الصفحة غير موجودة | مسار الأعمال الذكي</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#0A2239">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <script>
+    (function () {
+      try {
+        var l = localStorage.getItem('masar_lang');
+        if (l !== 'ar' && l !== 'en') l = 'ar';
+        var d = document.documentElement;
+        d.lang = l; d.dir = l === 'ar' ? 'rtl' : 'ltr'; d.dataset.lang = l; d.classList.add('js');
+      } catch (e) { document.documentElement.classList.add('js'); }
+    })();
+  </script>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script src="config.js" defer></script>
+  <script src="assets/js/i18n.js" defer></script>
+  <script src="assets/js/app.js" defer></script>
+</head>
+<body data-page="404">
+  <header class="site-header" id="site-header"></header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow"><span data-lang-block="ar">خطأ 404</span><span data-lang-block="en">Error 404</span></p>
+        <h1 data-lang-block="ar">الصفحة التي تبحث عنها غير موجودة.</h1>
+        <h1 data-lang-block="en">The page you are looking for does not exist.</h1>
+        <p class="page-hero-lead" data-lang-block="ar">ربما تغيّر الرابط أو حُذفت الصفحة. يمكنك العودة إلى الرئيسية، أو تجربة الوكيل الذكي، أو التواصل معنا مباشرة.</p>
+        <p class="page-hero-lead" data-lang-block="en">The link may have changed or the page may have been removed. Head back home, try the smart agent, or contact us directly.</p>
+        <div class="hero-actions" style="margin-top:26px;margin-bottom:0">
+          <a class="btn btn-primary" href="index.html">
+            <svg class="icon flip-rtl" aria-hidden="true"><use href="#i-arrow"></use></svg>
+            <span data-lang-block="ar">العودة إلى الرئيسية</span><span data-lang-block="en">Back to home</span>
+          </a>
+          <a class="btn btn-secondary" href="demo.html">
+            <svg class="icon" aria-hidden="true"><use href="#i-spark"></use></svg>
+            <span data-lang-block="ar">جرّب الوكيل الذكي</span><span data-lang-block="en">Try the smart agent</span>
+          </a>
+          <a class="link-arrow" href="contact.html">
+            <span data-lang-block="ar">تواصل معنا</span><span data-lang-block="en">Contact us</span>
+            <svg class="icon flip-rtl" aria-hidden="true"><use href="#i-arrow"></use></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <div id="global-cta"></div>
+  </main>
+
+  <footer class="site-footer" id="site-footer"></footer>
+</body>
+</html>
