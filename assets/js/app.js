@@ -1,7 +1,7 @@
 /* ============================================================
    مسار الأعمال الذكي — التطبيق الأساسي
    Masar Business Systems — core site app
-   Handles: language, header/footer, pricing, contact form, shared helpers
+   Handles: language, header/footer, pricing, founding offer, contact form, demo-preset helpers, shared helpers
    ============================================================ */
 (function () {
   'use strict';
@@ -96,6 +96,37 @@
     if (key === 'location') return currentLang === 'ar' ? (c.locationAr || '') : (c.locationEn || '');
     if (key === 'hours') return currentLang === 'ar' ? (c.hoursAr || '') : (c.hoursEn || '');
     return '';
+  }
+
+  /* ---------- Demo sandbox helpers (?preset=, ?biz=, utm_*) ---------- */
+  var DEMO_PRESETS = ['education', 'fitness', 'branches', 'general'];
+
+  function cleanParam(value, max) {
+    return String(value || '')
+      .replace(/[\u0000-\u001F\u007F<>]/g, '')
+      .replace(/\s+/g, ' ')
+      .trim()
+      .slice(0, max || 40);
+  }
+
+  function readParam(name) {
+    try { return new URLSearchParams(window.location.search).get(name) || ''; }
+    catch (e) { return ''; }
+  }
+
+  function getDemoPreset() {
+    var p = cleanParam(readParam('preset'), 20).toLowerCase();
+    return DEMO_PRESETS.indexOf(p) !== -1 ? p : 'general';
+  }
+
+  // Optional business name used to personalise a sandbox link: demo.html?preset=education&biz=Name
+  function getDemoBusiness() { return cleanParam(readParam('biz'), 40); }
+
+  // Campaign tags (Google Ads etc.) so each lead shows where it came from.
+  function getTrafficSource() {
+    var source = cleanParam(readParam('utm_source'), 40);
+    if (!source) return null;
+    return { source: source, medium: cleanParam(readParam('utm_medium'), 40), campaign: cleanParam(readParam('utm_campaign'), 40) };
   }
 
   /* ---------- Icons (injected once as an SVG sprite) ---------- */
@@ -394,6 +425,42 @@
     initReveal();
   }
 
+  /* ---------- Founding-clients offer banner (config.offer) ---------- */
+  function renderOffer() {
+    var o = CFG.offer;
+    var hosts = $$('[data-offer]');
+    if (!hosts.length && PAGE === 'pricing' && o && o.enabled) {
+      var anchor = $('[data-pricing]');
+      if (anchor && anchor.parentNode) {
+        var created = document.createElement('div');
+        created.setAttribute('data-offer', '');
+        anchor.parentNode.insertBefore(created, anchor);
+        hosts = [created];
+      }
+    }
+    hosts.forEach(function (host) {
+      if (!o || !o.enabled) { host.innerHTML = ''; return; }
+      var total = Number(o.slotsTotal || 0);
+      var left = Math.max(0, total - Number(o.slotsTaken || 0));
+      var vars = { total: total, left: left, days: Number(o.bonusSupportDays || 0) };
+      var perks = ['offer.perk1', 'offer.perk2', 'offer.perk3'].map(function (key) {
+        return '<li>' + icon('check') + '<span>' + escapeHTML(t(key, vars)) + '</span></li>';
+      }).join('');
+      host.innerHTML =
+        '<aside class="offer-banner" aria-labelledby="offer-title">' +
+          '<div class="offer-copy">' +
+            '<h3 id="offer-title">' + icon('star') + '<span>' + escapeHTML(t('offer.title')) + '</span></h3>' +
+            '<p>' + escapeHTML(t('offer.text', vars)) + '</p>' +
+            '<ul class="offer-perks">' + perks + '</ul>' +
+          '</div>' +
+          '<div class="offer-side">' +
+            '<p class="offer-slots">' + escapeHTML(left > 0 ? t('offer.slots', vars) : t('offer.full')) + '</p>' +
+            '<a class="btn btn-gold" href="contact.html?service=general"><span>' + escapeHTML(t('offer.cta')) + '</span>' + icon('arrow', 'flip-rtl') + '</a>' +
+          '</div>' +
+        '</aside>';
+    });
+  }
+
   /* ---------- i18n application + language switch ---------- */
   function applyI18n(root) {
     var scope = root || document;
@@ -460,6 +527,7 @@
     refreshContactBindings();
     refreshStaticWaLinks();
     renderPricing();
+    renderOffer();
     populateServiceSelect();
     if (lastContact) renderContactSuccess(lastContact.result, lastContact.payload, true);
     if (lastContactError) renderContactError(lastContactError.error, lastContactError.payload, true);
@@ -489,6 +557,7 @@
       consent: true,
       website: data.website || '',
       source: data.source || PAGE || 'site',
+      preset: data.preset || (PAGE === 'agent' || PAGE === 'demo' ? getDemoPreset() : ''),
       pageUrl: window.location.href,
       submittedAt: new Date().toISOString(),
       client: 'masar-static-v1'
@@ -841,6 +910,7 @@
     refreshContactBindings();
     refreshStaticWaLinks();
     renderPricing();
+    renderOffer();
     initContactForm();
     initChromeEvents();
     initReveal();
@@ -868,7 +938,10 @@
     getConfig: function () { return CFG; },
     prefersReducedMotion: prefersReducedMotion,
     scrollToEl: scrollToEl,
-    logoMark: logoMark
+    logoMark: logoMark,
+    getDemoPreset: getDemoPreset,
+    getDemoBusiness: getDemoBusiness,
+    getTrafficSource: getTrafficSource
   };
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);

@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title data-i18n="meta.contact.title">تواصل معنا | مسار الأعمال الذكي</title>
-  <meta name="description" content="أرسل طلبك مباشرة أو تواصل عبر واتساب. نستهدف الرد خلال يوم عمل واحد ونخدم عُمان والخليج عن بُعد." data-i18n-content="meta.contact.desc">
-  <meta property="og:title" content="تواصل معنا | مسار الأعمال الذكي" data-i18n-content="meta.contact.title">
-  <meta property="og:description" content="أرسل طلبك مباشرة أو تواصل عبر واتساب. نستهدف الرد خلال يوم عمل واحد." data-i18n-content="meta.contact.desc">
+  <title data-i18n="meta.demo.title">جرّب الوكيل الذكي | مسار الأعمال الذكي</title>
+  <meta name="description" content="جرّب وكيل الاستقبال والتسجيل الآن: اختر البرنامج أو الخدمة، أدخل بياناتك، واحصل على ملخص فوري ورقم مرجع للطلب." data-i18n-content="meta.demo.desc">
+  <meta property="og:title" content="جرّب الوكيل الذكي | مسار الأعمال الذكي" data-i18n-content="meta.demo.title">
+  <meta property="og:description" content="جرّب وكيل الاستقبال والتسجيل الآن: اختر البرنامج أو الخدمة، أدخل بياناتك، واحصل على ملخص فوري ورقم مرجع للطلب." data-i18n-content="meta.demo.desc">
   <meta property="og:type" content="website">
   <meta name="theme-color" content="#0A2239">
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
@@ -24,11 +24,13 @@
     })();
   </script>
   <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="stylesheet" href="assets/css/demo-presets.css">
   <script src="config.js" defer></script>
   <script src="assets/js/i18n.js" defer></script>
   <script src="assets/js/app.js" defer></script>
+  <script src="assets/js/agent.js" defer></script>
 </head>
-<body data-page="contact">
+<body data-page="agent">
   <header class="site-header" id="site-header"></header>
 
   <main id="main">
@@ -38,179 +40,65 @@
         <nav class="breadcrumbs" aria-label="Breadcrumb">
           <a href="index.html" data-lang-block="ar">الرئيسية</a><a href="index.html" data-lang-block="en">Home</a>
           <span class="sep">/</span>
-          <span data-lang-block="ar">تواصل معنا</span><span data-lang-block="en">Contact</span>
+          <span data-lang-block="ar">الوكيل الذكي</span><span data-lang-block="en">Smart agent</span>
         </nav>
-        <p class="eyebrow"><span data-lang-block="ar">تواصل معنا</span><span data-lang-block="en">Contact us</span></p>
-        <h1 data-lang-block="ar">لنتحدث عن النظام الذي يحتاجه عملك.</h1>
-        <h1 data-lang-block="en">Let’s talk about the system your business needs.</h1>
-        <p class="page-hero-lead" data-lang-block="ar">أرسل طلبك عبر النموذج أو تواصل مباشرة عبر واتساب. نستهدف الرد خلال يوم عمل واحد، ونخدم رواد الاعمال بجميع انحاء العالم عن بُعد.</p>
-        <p class="page-hero-lead" data-lang-block="en">Send your request through the form or message us directly on WhatsApp. We aim to reply within one business day and serve Entrepreneurs all over the world remotely.</p>
+        <p class="eyebrow" data-i18n="demoUi.heroEyebrow">جرّب بنفسك</p>
+        <h1 data-demo-title>جرّب وكيل الاستقبال على سيناريو يشبه نشاطك.</h1>
+        <p class="page-hero-lead" data-demo-lead></p>
+        <div class="dm-badges">
+          <span class="dm-badge" data-demo-badge>نموذج تفاعلي حي — Interactive Sandbox</span>
+          <span class="dm-biz" data-demo-biz hidden></span>
+        </div>
       </div>
     </section>
 
-    <!-- ============ CONTACT ============ -->
+    <!-- ============ SANDBOX ============ -->
     <section class="section section--tight">
-      <div class="container contact-grid">
-        <div class="contact-side">
-          <div class="contact-card reveal">
-            <h2 data-lang-block="ar">الطريق الأسرع للبدء</h2>
-            <h2 data-lang-block="en">The fastest way to start</h2>
-            <p data-lang-block="ar">أرسل رسالة واتساب قصيرة أو املأ النموذج. كلاهما يصل إلى نفس المكان، ونحن نقرأ كل طلب بعناية.</p>
-            <p data-lang-block="en">Send a short WhatsApp message or fill in the form. Both reach the same place, and we read every request carefully.</p>
-            <a class="btn btn-wa btn-block" data-wa-generic href="#" target="_blank" rel="noopener">
-              <svg class="icon icon--wa" aria-hidden="true"><use href="#i-whatsapp"></use></svg>
-              <span data-i18n="common.whatsapp">تواصل عبر واتساب</span>
-            </a>
-            <div class="contact-channels">
-              <div class="channel">
-                <span class="channel-icon"><svg class="icon" aria-hidden="true"><use href="#i-mail"></use></svg></span>
-                <div>
-                  <small data-lang-block="ar">البريد الإلكتروني</small><small data-lang-block="en">Email</small>
-                  <a data-contact="email" href="mailto:e.m.elhawary@gmail.com"><span>e.m.elhawary@gmail.com</span></a>
-                </div>
-              </div>
-              <div class="channel">
-                <span class="channel-icon"><svg class="icon" aria-hidden="true"><use href="#i-phone"></use></svg></span>
-                <div>
-                  <small data-lang-block="ar">الهاتف / واتساب / تيليجرام</small><small data-lang-block="en">Phone / WhatsApp / Telegram</small>
-                  <a data-contact="phoneDisplay" href="tel:+201111383748"><span dir="ltr">+20 111 138 3748</span></a>
-                </div>
-              </div>
-              <div class="channel">
-                <span class="channel-icon"><svg class="icon" aria-hidden="true"><use href="#i-pin"></use></svg></span>
-                <div>
-                  <small data-lang-block="ar">الموقع</small><small data-lang-block="en">Location</small>
-                  <strong data-contact="location">مصر · خدمة عن بُعد لرواد الاعمال</strong>
-                </div>
-              </div>
-              <div class="channel">
-                <span class="channel-icon"><svg class="icon" aria-hidden="true"><use href="#i-clock"></use></svg></span>
-                <div>
-                  <small data-lang-block="ar">ساعات العمل</small><small data-lang-block="en">Working hours</small>
-                  <strong data-contact="hours">الأحد – الخميس، 9:00 ص – 6:00 م</strong>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="contact-assurance reveal" data-delay="1">
-            <svg class="icon" aria-hidden="true"><use href="#i-lock"></use></svg>
-            <p data-lang-block="ar">بياناتك تُستخدم فقط للتواصل بشأن طلبك، ولا نبيعها أو نشاركها لأغراض تسويقية. راجع <a href="legal.html#privacy">سياسة الخصوصية</a>.</p>
-            <p data-lang-block="en">Your details are used only to respond to your request. We never sell them or share them for marketing. Read our <a href="legal.html#privacy">Privacy Policy</a>.</p>
-          </div>
+      <div class="container">
+        <div class="dm-tabs" id="preset-tabs" role="navigation" data-i18n-aria-label="demoUi.tabsLabel" aria-label="اختر سيناريو التجربة">
+          <a class="dm-tab" href="?preset=education">مراكز تعليمية</a>
+          <a class="dm-tab" href="?preset=fitness">أندية رياضية</a>
+          <a class="dm-tab" href="?preset=branches">مؤسسات متعددة الفروع</a>
+          <a class="dm-tab" href="?preset=general">الوكيل الفعلي</a>
         </div>
 
-        <div class="form-card reveal" data-delay="1" id="contact-form-card">
-          <div class="form-card-head">
-            <h2 data-lang-block="ar">أرسل طلبك</h2>
-            <h2 data-lang-block="en">Send your request</h2>
-            <p data-lang-block="ar">أخبرنا بما تحتاجه، وسنعود إليك بأسئلة أقل وعرض أوضح. الحقول المعلَّمة بـ * مطلوبة.</p>
-            <p data-lang-block="en">Tell us what you need, and we will come back with fewer questions and a clearer proposal. Fields marked * are required.</p>
-          </div>
+        <p class="dm-notice" data-demo-notice></p>
 
-          <form id="contact-form" novalidate autocomplete="on">
+        <div class="dm-grid" id="agent-app">
+          <section class="dm-chat" aria-label="Masar agent">
+            <header class="dm-chat-head">
+              <span class="dm-avatar" aria-hidden="true"><svg class="icon"><use href="#i-spark"></use></svg></span>
+              <div class="dm-chat-title">
+                <strong data-agent-name>وكيل مسار</strong>
+                <small data-i18n="agent.online">متصل الآن · يرد فورًا</small>
+              </div>
+            </header>
+            <div class="dm-progress" id="agent-progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" data-i18n-aria-label="agent.progressLabel" aria-label="تقدّم التسجيل">
+              <span id="agent-progress-bar"></span>
+            </div>
+            <div class="dm-log" id="agent-log" role="log" aria-live="polite"></div>
+            <div class="dm-composer" id="agent-composer"></div>
             <div class="hp-field" aria-hidden="true">
-              <label for="cf-hp-field">Leave this field empty</label>
-              <input type="text" id="cf-hp-field" name="hp_field" tabindex="-1" autocomplete="off">
+              <label for="agent-hp">Leave this field empty</label>
+              <input type="text" id="agent-hp" name="hp_field" tabindex="-1" autocomplete="off">
             </div>
+          </section>
 
-            <div class="form-grid">
-              <div class="field">
-                <label for="cf-name"><span data-lang-block="ar">الاسم الكامل <span class="req">*</span></span><span data-lang-block="en">Full name <span class="req">*</span></span></label>
-                <input class="input" type="text" id="cf-name" name="name" autocomplete="name" maxlength="80" placeholder="مثال: أحمد الحارثي" data-i18n-placeholder="contactUi.namePlaceholder" aria-describedby="cf-name-error" required>
-                <p class="field-error" id="cf-name-error" data-error-for="name" hidden></p>
-              </div>
-
-              <div class="field">
-                <label for="cf-phone"><span data-lang-block="ar">رقم الواتساب <span class="req">*</span></span><span data-lang-block="en">WhatsApp number <span class="req">*</span></span></label>
-                <input class="input input--ltr" type="tel" id="cf-phone" name="phone" inputmode="tel" autocomplete="tel" dir="ltr" maxlength="24" placeholder="+20 111 138 3748" aria-describedby="cf-phone-error" required>
-                <p class="field-error" id="cf-phone-error" data-error-for="phone" hidden></p>
-              </div>
-
-              <div class="field">
-                <label for="cf-email"><span data-lang-block="ar">البريد الإلكتروني <span class="req">*</span></span><span data-lang-block="en">Email address <span class="req">*</span></span></label>
-                <input class="input input--ltr" type="email" id="cf-email" name="email" inputmode="email" autocomplete="email" dir="ltr" maxlength="120" placeholder="name@example.com" aria-describedby="cf-email-error" required>
-                <p class="field-error" id="cf-email-error" data-error-for="email" hidden></p>
-              </div>
-
-              <div class="field">
-                <label for="cf-topic"><span data-lang-block="ar">الباقة أو الخدمة المطلوبة <span class="req">*</span></span><span data-lang-block="en">Package or service needed <span class="req">*</span></span></label>
-                <select class="input" id="cf-topic" name="topic" aria-describedby="cf-topic-error" required>
-                  <option value="">اختر الباقة أو الخدمة</option>
-                </select>
-                <p class="field-error" id="cf-topic-error" data-error-for="topic" hidden></p>
-              </div>
-
-              <div class="field field--full">
-                <label for="cf-message"><span data-lang-block="ar">تفاصيل الطلب (اختياري)</span><span data-lang-block="en">Request details (optional)</span></label>
-                <textarea class="input" id="cf-message" name="message" rows="5" maxlength="1500" placeholder="أخبرنا عن مشروعك، جمهورك، والنتيجة التي تريد الوصول إليها…" data-i18n-placeholder="contactUi.messagePlaceholder"></textarea>
-              </div>
-
-              <div class="field field--full">
-                <label class="check" for="cf-consent">
-                  <input type="checkbox" id="cf-consent" name="consent" aria-describedby="cf-consent-error">
-                  <span class="check-box" aria-hidden="true"><svg class="icon"><use href="#i-check"></use></svg></span>
-                  <span class="check-text">
-                    <span data-i18n="contactUi.consentBefore">أوافق على</span>
-                    <a href="legal.html#privacy" target="_blank" rel="noopener" data-i18n="contactUi.consentLink">سياسة الخصوصية</a>
-                    <span data-i18n="contactUi.consentAfter">واستخدام بياناتي للتواصل بشأن هذا الطلب.</span>
-                  </span>
-                </label>
-                <p class="field-error" id="cf-consent-error" data-error-for="consent" hidden></p>
-              </div>
-
-              <div class="field field--full form-actions">
-                <button class="btn btn-primary btn-lg" type="submit">
-                  <svg class="icon" aria-hidden="true"><use href="#i-send"></use></svg>
-                  <span data-submit-label data-i18n="contactUi.submit">أرسل الطلب</span>
-                </button>
-                <p class="form-note" data-lang-block="ar">بالضغط على الإرسال، سيُسجَّل طلبك برقم مرجع وتصلك رسالة واتساب جاهزة للإرسال.</p>
-                <p class="form-note" data-lang-block="en">When you send, your request is recorded with a reference and a ready WhatsApp message is prepared.</p>
-              </div>
-            </div>
-
-            <div class="form-error-box" id="contact-error" role="alert" hidden>
-              <strong id="ce-title">لم نتمكن من إرسال الطلب</strong>
-              <p id="ce-message"></p>
-              <a class="btn btn-wa btn-sm" id="ce-whatsapp" href="#" target="_blank" rel="noopener">
-                <svg class="icon icon--wa" aria-hidden="true"><use href="#i-whatsapp"></use></svg>
-                <span data-i18n="contactUi.waFallback">إرسال الطلب عبر واتساب بدلًا من ذلك</span>
-              </a>
-            </div>
-          </form>
-
-          <div class="success-panel" id="contact-success" hidden>
-            <span class="success-icon"><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg></span>
-            <h2 data-i18n="contactUi.successTitle">وصل طلبك… وشكرًا لثقتك.</h2>
-            <p data-i18n="contactUi.successText">سجلنا تفاصيل طلبك برقم مرجع خاص. سنراجعها ونتواصل معك عبر واتساب أو البريد خلال يوم عمل واحد.</p>
-            <div class="success-ref">
-              <span data-i18n="contactUi.refLabel">رقم المرجع</span>
-              <strong id="cs-ref" dir="ltr">—</strong>
-            </div>
-            <p class="success-note" id="cs-demo-note" data-i18n="contactUi.demoNote" hidden>هذه نسخة تجريبية غير مرتبطة بنظام التسجيل بعد. طلبك محفوظ في متصفحك فقط؛ استخدم زر واتساب لإرساله إلينا.</p>
-            <p class="success-note success-note--warn" id="cs-partial" data-i18n="contactUi.partialAlert" hidden>تم حفظ الطلب، لكن تعذّر إرسال أحد الإشعارات الداخلية. أرسل نسخة عبر واتساب لضمان وصولها سريعًا.</p>
-            <div class="success-next">
-              <h3 data-i18n="contactUi.nextTitle">ماذا بعد؟</h3>
-              <ul>
-                <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span data-i18n="contactUi.next1">مراجعة طلبك وتحديد النطاق المناسب.</span></li>
-                <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span data-i18n="contactUi.next2">التواصل معك لتأكيد التفاصيل أو حجز الاستشارة.</span></li>
-                <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span data-i18n="contactUi.next3">إرسال عرض مكتوب واضح قبل أي دفعة.</span></li>
-              </ul>
-            </div>
-            <div class="success-actions">
-              <a class="btn btn-wa" id="cs-whatsapp" href="#" target="_blank" rel="noopener">
-                <svg class="icon icon--wa" aria-hidden="true"><use href="#i-whatsapp"></use></svg>
-                <span data-i18n="contactUi.whatsappSend">أرسل نسخة الطلب عبر واتساب</span>
-              </a>
-              <button class="btn btn-secondary" type="button" id="cs-new">
-                <svg class="icon" aria-hidden="true"><use href="#i-refresh"></use></svg>
-                <span data-i18n="contactUi.newRequest">إرسال طلب آخر</span>
-              </button>
-            </div>
-          </div>
+          <aside class="dm-ticket" id="agent-ticket" aria-live="polite"></aside>
         </div>
+
+        <aside class="dm-honesty">
+          <svg class="icon" aria-hidden="true"><use href="#i-shield"></use></svg>
+          <div>
+            <h2 data-i18n="demoUi.honestyTitle">شفافية كاملة</h2>
+            <p data-i18n="demoUi.honestyText"></p>
+          </div>
+        </aside>
+        <noscript><p class="dm-notice">JavaScript is required to run the interactive demo. / يلزم تفعيل جافاسكربت لتشغيل النموذج التفاعلي.</p></noscript>
       </div>
     </section>
+
+    <div id="global-cta"></div>
   </main>
 
   <footer class="site-footer" id="site-footer"></footer>

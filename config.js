@@ -19,8 +19,8 @@ window.MASAR_CONFIG = {
     whatsappNumber: "201111383748",
     phoneDisplay: "+20 111 138 3748",
     email: "masar@code4zone.com",
-    locationAr: "خدمة عن بُعد لجميع أنحاء العالم",
-    locationEn: "Remote delivery worldwide",
+    locationAr: "لجميع أنحاء العالم عن بُعد",
+    locationEn: "Worldwide remotely",
     hoursAr: "الأحد – الخميس، 9:00 ص – 6:00 م",
     hoursEn: "Sunday – Thursday, 9:00 AM – 6:00 PM"
   },
@@ -49,6 +49,17 @@ window.MASAR_CONFIG = {
   demo: {
     agentNameAr: "وكيل مسار",
     agentNameEn: "Masar Agent"
+  },
+
+  /* برنامج العملاء المؤسسين: نفس الأسعار المعلنة بلا خصومات وهمية.
+     غيّر slotsTaken يدويًا كلما قبلت مشروعًا حتى يبقى العدّاد صادقًا.
+     Founding-clients programme: same published prices, no fake discounts.
+     Update slotsTaken by hand whenever you accept a project so the counter stays honest. */
+  offer: {
+    enabled: true,
+    slotsTotal: 3,
+    slotsTaken: 0,
+    bonusSupportDays: 14
   },
 
   currency: "USD",

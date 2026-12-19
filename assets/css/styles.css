@@ -996,3 +996,43 @@ html[dir="rtl"] .ticket-row dd[dir="ltr"] { text-align: right; }
   .page-hero { background: #fff; border-bottom: 1px solid #ccc; }
   html[data-lang="ar"] [data-lang-block="en"], html[data-lang="en"] [data-lang-block="ar"] { display: none !important; }
 }
+
+/* ============================================================
+   Demo scenarios, transparency note, founding-clients offer
+   (added with ?preset= sandbox update — uses the tokens above)
+   ============================================================ */
+body[data-page="agent"] .wa-float { display: none; }
+
+.demo-badges { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+.demo-badge, .demo-biz { display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; border-radius: 999px; font-size: 0.8rem; font-weight: 700; line-height: 1.6; }
+.demo-badge { background: var(--ink); color: #fff; border: 1px solid var(--ink); }
+.demo-badge::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--gold); }
+.demo-badge--live { background: #fff; color: var(--ink); border-color: var(--line-strong); }
+.demo-biz { background: var(--gold-soft); color: #5c4720; border: 1px solid rgba(199, 154, 69, 0.5); }
+.demo-biz[hidden] { display: none; }
+
+.preset-tabs, .preset-links { display: flex; flex-wrap: wrap; gap: 8px; }
+.preset-tabs { margin-bottom: 18px; }
+.preset-links-label { margin: 22px 0 8px; color: var(--muted); font-size: 0.86rem; }
+.preset-tab { display: inline-flex; align-items: center; padding: 8px 16px; border-radius: 999px; border: 1px solid var(--line-strong); background: #fff; color: var(--ink); font-size: 0.88rem; font-weight: 600; line-height: 1.5; transition: border-color 0.2s, background 0.2s, color 0.2s; }
+.preset-tab:hover { border-color: var(--gold); background: var(--gold-pale); }
+.preset-tab.is-active { background: var(--ink); border-color: var(--ink); color: #fff; }
+.preset-tab:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+
+.agent-actions { display: grid; gap: 8px; }
+.demo-honesty { display: flex; align-items: flex-start; gap: 14px; margin-top: 22px; padding: 18px 20px; border-radius: 18px; background: var(--gold-pale); border: 1px dashed rgba(199, 154, 69, 0.6); }
+.demo-honesty > .icon { flex-shrink: 0; width: 24px; height: 24px; margin-top: 4px; color: #9a7226; }
+.demo-honesty h2 { font-size: 1rem; margin-bottom: 4px; }
+.demo-honesty p { margin: 0; color: var(--text); font-size: 0.92rem; line-height: 1.85; }
+
+.offer-banner { display: grid; gap: 20px; margin-bottom: 30px; padding: 26px 28px; border-radius: 24px; background: linear-gradient(165deg, #0e2d49 0%, #071a2b 78%); border: 1px solid rgba(199, 154, 69, 0.5); color: #dce7f0; }
+.offer-banner h3 { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; color: #fff; font-size: 1.2rem; }
+.offer-banner h3 .icon { width: 22px; height: 22px; color: var(--gold-2); }
+.offer-banner p { margin: 0 0 12px; color: #c9d6e2; font-size: 0.93rem; line-height: 1.9; }
+.offer-perks { display: grid; gap: 8px; margin: 0; padding: 0; list-style: none; }
+.offer-perks li { display: flex; align-items: flex-start; gap: 10px; font-size: 0.9rem; line-height: 1.8; }
+.offer-perks li .icon { flex-shrink: 0; width: 19px; height: 19px; margin-top: 4px; padding: 3px; border-radius: 50%; background: rgba(199, 154, 69, 0.2); color: var(--gold-2); stroke-width: 2.4; }
+.offer-side { display: grid; gap: 12px; align-content: center; justify-items: start; }
+.offer-slots { margin: 0 !important; color: var(--gold-2) !important; font-weight: 700; }
+@media (min-width: 860px) { .offer-banner { grid-template-columns: minmax(0, 1fr) auto; align-items: center; } }
+

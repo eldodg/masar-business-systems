@@ -7,11 +7,11 @@ window.MASAR_I18N = {
     meta: {
       home: {
         title: "مسار الأعمال الذكي | أنظمة ويب وأتمتة استقبال العملاء",
-        desc: "نصمّم صفحات هبوط ثنائية اللغة، وكلاء استقبال وتسجيل أذكياء، وربطًا محكمًا بالبيانات والإشعارات الفورية لرواد الأعمال والمراكز التعليمية في جميع أنحاء العالم."
+        desc: "نصمّم صفحات هبوط ثنائية اللغة، وكلاء استقبال وتسجيل أذكياء، وربطًا محكمًا بالبيانات والإشعارات الفورية لرواد الأعمال والمراكز التعليمية — تسليم لجميع أنحاء العالم عن بُعد."
       },
       about: {
         title: "من نحن | مسار الأعمال الذكي",
-        desc: "استوديو رقمي متخصص في هندسة الواجهات، تنظيم البيانات، وبناء وكلاء الاستقبال للمؤسسات التعليمية والأعمال في جميع أنحاء العالم."
+        desc: "استوديو رقمي متخصص في هندسة الواجهات، تنظيم البيانات، وبناء وكلاء الاستقبال للمؤسسات التعليمية والأعمال — تسليم لجميع أنحاء العالم عن بُعد."
       },
       services: {
         title: "الخدمات والحلول | مسار الأعمال الذكي",
@@ -31,7 +31,7 @@ window.MASAR_I18N = {
       },
       contact: {
         title: "تواصل معنا | مسار الأعمال الذكي",
-        desc: "أرسل طلبك مباشرة أو تواصل عبر واتساب. نستهدف الرد خلال يوم عمل واحد ونخدم العملاء في جميع أنحاء العالم عن بُعد."
+        desc: "أرسل طلبك مباشرة أو تواصل عبر واتساب. نستهدف الرد خلال يوم عمل واحد ونقدّم خدماتنا لجميع أنحاء العالم عن بُعد."
       }
     },
 
@@ -79,14 +79,14 @@ window.MASAR_I18N = {
     },
 
     footer: {
-      tagline: "أنظمة ويب وأتمتة استقبال مبنية بهندسة دقيقة، لرواد الأعمال والمؤسسات التعليمية في جميع أنحاء العالم.",
+      tagline: "أنظمة ويب وأتمتة استقبال مبنية بهندسة دقيقة، لرواد الأعمال والمؤسسات التعليمية — تسليم لجميع أنحاء العالم عن بُعد.",
       quickTitle: "روابط سريعة",
       servicesTitle: "القدرات الأساسية",
       contactTitle: "تواصل مباشر",
       rights: "جميع الحقوق محفوظة.",
       privacy: "سياسة الخصوصية",
       terms: "الشروط والأحكام",
-      madeIn: "مصمَّم بعناية لخدمة الأعمال عن بُعد",
+      madeIn: "مصمَّم بعناية — تسليم لجميع أنحاء العالم عن بُعد",
       socialLabel: "روابط التواصل الاجتماعي"
     },
 
@@ -288,6 +288,110 @@ window.MASAR_I18N = {
       viewPricing: "استعرض الباقات",
       langAr: "العربية",
       langEn: "English"
+    },
+
+    offer: {
+      title: "برنامج العملاء المؤسسين",
+      text: "نبني الآن أولى أعمالنا المرجعية، ونقبل {total} مشاريع فقط بنفس الأسعار المعلنة، دون خصومات وهمية. في المقابل تحصل على مزايا فعلية، ونطلب موافقتك على نشر دراسة حالة صادقة بعد الإطلاق.",
+      perk1: "{days} يومًا إضافيًا من الدعم الفني فوق مدة باقتك",
+      perk2: "أولوية في الجدولة وجلسة مراجعة بعد الإطلاق",
+      perk3: "لا يُنشر اسمك أو نتائجك إلا بموافقتك الكتابية وبأرقام حقيقية فقط",
+      slots: "المقاعد المتاحة الآن: {left} من {total}",
+      full: "اكتمل العدد الحالي. اترك طلبك لقائمة الانتظار.",
+      cta: "اطلب مقعدًا"
+    },
+
+    demoUi: {
+      heroEyebrow: "جرّب بنفسك",
+      heroLead: "اختر سيناريو يشبه نشاطك، وشاهد كيف يتحول الحوار إلى طلب منظم يصل إلى الجهة الصحيحة. هذه نماذج تفاعلية لتوضيح آلية العمل، وليست أعمال عملاء.",
+      badge: "نموذج تفاعلي حي — Interactive Sandbox",
+      badgeLive: "الوكيل الفعلي — يرسل طلبك إلينا",
+      tabsLabel: "اختر سيناريو التجربة",
+      honestyTitle: "شفافية كاملة",
+      honestyText: "لا نعرض شهادات ولا أرقام نتائج لم تحدث. ما تراه هنا هو آلية العمل نفسها: جرّبها بنفسك، ثم احكم.",
+      bizLabel: "نسخة مخصصة لـ {biz}",
+      noticeSandbox: "نموذج تفاعلي: جرّب بحرية وببيانات تجريبية. لا يُرسل شيء خارج متصفحك إلا إذا اخترت «أرسل طلبًا فعليًا» في الخطوة الأخيرة.",
+      noticeLive: "هذا هو الوكيل الفعلي: عند التأكيد يصلنا طلبك ونتواصل معك.",
+      qReview: "اكتمل الإدخال. راجع الملخص بجانبك، ثم اختر: محاكاة داخل متصفحك فقط، أو إرسال طلب فعلي إلى مسار.",
+      sandboxConsent: "أفهم أن هذه تجربة تفاعلية، وأوافق على إرسال بياناتي إلى مسار للتواصل معي بشأن هذا السيناريو.",
+      sandboxSubmit: "أرسل طلبًا فعليًا إلى مسار",
+      simulateBtn: "شاهد المحاكاة دون إرسال",
+      simulating: "تجري المحاكاة…",
+      simulateDone: "اكتملت المحاكاة داخل متصفحك فقط، ولم يُرسل أي شيء. هكذا كان الطلب سيصل إلى فريق النشاط برقم مرجع {ref}.",
+      simDoneTitle: "اكتملت المحاكاة",
+      statusSim: "محاكاة فقط",
+      wantThis: "أريد هذا النظام لنشاطي",
+      tryAnother: "جرّب سيناريو آخر",
+      routedTo: "يُوجَّه إلى",
+      sheetTab: "تبويب Google Sheets",
+      source: "مصدر الزيارة",
+      sourceDirect: "مباشر",
+      sandboxProgram: "نموذج تفاعلي: {name}",
+      general: {
+        tab: "الوكيل الفعلي",
+        title: "تحدّث إلى وكيل مسار.",
+        lead: "سجّل طلبك خطوة بخطوة، وسيصلنا منظمًا برقم مرجع، لنتواصل معك عبر واتساب أو البريد."
+      }
+    },
+
+    presets: {
+      education: {
+        tab: "مراكز تعليمية",
+        title: "مركز تعليمي: حجز حصة تجريبية وفرز الاستفسارات.",
+        lead: "أولياء الأمور والطلاب يحجزون حصة تجريبية، واستفسارات الفرنشايز تذهب تلقائيًا إلى مكتب مختلف.",
+        persona: "أكاديمية نموذجية",
+        greeting: "أهلًا بك في {biz}. أنا وكيل الاستقبال، وسأساعدك على حجز حصة تجريبية في خطوات قصيرة. من أنت؟",
+        steps: {
+          audience: { q: "من أنت؟", label: "صفة المستفسر" },
+          level: { q: "ما المرحلة أو البرنامج المناسب؟", qAlt: "ما نوع اهتمامك بالفرنشايز؟", label: "المرحلة / الاهتمام" },
+          slot: { q: "متى يناسبك موعد الحصة التجريبية؟", qAlt: "متى يناسبك اتصال من مكتب الشراكات؟", label: "الموعد المفضل" }
+        },
+        options: {
+          audience: { parent: "ولي أمر", student: "طالب", franchise: "استفسار فرنشايز / شراكة" },
+          level: { primary: "المرحلة الابتدائية", prep: "المرحلة الإعدادية", secondary: "المرحلة الثانوية", courses: "دورات ولغات", "f-open": "افتتاح فرع جديد", "f-info": "معرفة الشروط والتكلفة" },
+          slot: { weekday: "أيام الأسبوع مساءً", weekend: "عطلة نهاية الأسبوع", online: "حصة أونلاين", "call-am": "اتصال صباحًا", "call-pm": "اتصال مساءً" }
+        },
+        hints: { audience: { franchise: "يُوجَّه إلى مكتب الشراكات بدل مكتب القبول" } },
+        routes: { admissions: "مكتب القبول والتسجيل", partnerships: "مكتب الشراكات والفرنشايز" }
+      },
+      fitness: {
+        tab: "أندية رياضية",
+        title: "نادٍ رياضي: توجيه عملاء الإعلانات إلى الفرع الأقرب.",
+        lead: "كل نقرة إعلان تنتهي ببيانات كاملة ومصدر معروف، وإشعار فوري لمدير الفرع المناسب بدل رسائل ضائعة.",
+        persona: "نادٍ نموذجي",
+        greeting: "أهلًا بك في {biz}! أنا وكيل الانضمام، وبخطوات قصيرة سنوجّهك إلى الفرع الأقرب. ما هدفك؟",
+        steps: {
+          goal: { q: "ما هدفك الحالي؟", label: "الهدف" },
+          branch: { q: "اختر أقرب فرع إليك.", label: "الفرع" },
+          time: { q: "متى تفضّل أن يتصل بك مدير الفرع؟", label: "وقت الاتصال" }
+        },
+        options: {
+          goal: { transformation: "برنامج تحوّل جسدي", challenge: "تحدي الشهر الجماعي", membership: "اشتراك عادي في النادي" },
+          branch: { downtown: "فرع وسط المدينة", north: "الفرع الشمالي", west: "الفرع الغربي" },
+          time: { morning: "صباحًا", afternoon: "بعد الظهر", evening: "مساءً" }
+        },
+        hints: { goal: { transformation: "برنامج متابعة مع مدرب", challenge: "تحدٍّ جماعي لمدة محددة" } },
+        routes: { manager: "مدير {branch}" },
+        alertsTitle: "إشعار فوري لمدير الفرع"
+      },
+      branches: {
+        tab: "مؤسسات متعددة الفروع",
+        title: "مؤسسة متعددة الفروع: فرز حسب الدولة والفرع.",
+        lead: "كل طلب يحصل على رقم مرجع ويُسجَّل تلقائيًا في التبويب الصحيح بدل جدول واحد مزدحم.",
+        persona: "مؤسسة نموذجية",
+        greeting: "أهلًا بك في {biz}. أنا وكيل الاستقبال، وسأوجّه طلبك إلى الفرع الصحيح. في أي دولة أنت؟",
+        steps: {
+          country: { q: "في أي دولة أنت؟", label: "الدولة" },
+          branch: { q: "اختر الفرع الأقرب إليك.", label: "الفرع" },
+          kind: { q: "ما نوع طلبك؟", label: "نوع الطلب" }
+        },
+        options: {
+          country: { eg: "مصر", sa: "السعودية", ae: "الإمارات" },
+          branch: { "eg-cairo": "القاهرة", "eg-alex": "الإسكندرية", "sa-riyadh": "الرياض", "sa-jeddah": "جدة", "ae-dubai": "دبي", "ae-abudhabi": "أبوظبي" },
+          kind: { register: "تسجيل جديد", info: "استفسار عن الخدمات", support: "دعم أو متابعة" }
+        },
+        routes: { desk: "مكتب فرع {branch}" }
+      }
     }
   },
 
@@ -295,11 +399,11 @@ window.MASAR_I18N = {
     meta: {
       home: {
         title: "Masar Business Systems | Bilingual web systems & smart intake automation",
-        desc: "We build bilingual landing pages, smart intake and registration agents, and reliable data and instant-alert automations for businesses and education centres worldwide."
+        desc: "We build bilingual landing pages, smart intake and registration agents, and reliable data and instant-alert automations for businesses and education centres — delivered worldwide remotely."
       },
       about: {
         title: "About Us | Masar Business Systems",
-        desc: "A digital studio focused on interface engineering, organised data, and intake agents for education institutions and businesses worldwide."
+        desc: "A digital studio focused on interface engineering, organised data, and intake agents for education institutions and businesses — delivered worldwide remotely."
       },
       services: {
         title: "Services & Solutions | Masar Business Systems",
@@ -319,7 +423,7 @@ window.MASAR_I18N = {
       },
       contact: {
         title: "Contact Us | Masar Business Systems",
-        desc: "Send your request directly or reach us on WhatsApp. We aim to reply within one business day and serve clients worldwide remotely."
+        desc: "Send your request directly or reach us on WhatsApp. We aim to reply within one business day and deliver worldwide remotely."
       }
     },
 
@@ -367,14 +471,14 @@ window.MASAR_I18N = {
     },
 
     footer: {
-      tagline: "Web systems and intake automation built with careful engineering, for businesses and education institutions worldwide.",
+      tagline: "Web systems and intake automation built with careful engineering, for businesses and education institutions — delivered worldwide remotely.",
       quickTitle: "Quick links",
       servicesTitle: "Core capabilities",
       contactTitle: "Direct contact",
       rights: "All rights reserved.",
       privacy: "Privacy Policy",
       terms: "Terms & Conditions",
-      madeIn: "Crafted for remote business delivery",
+      madeIn: "Crafted with care — delivered worldwide remotely",
       socialLabel: "Social links"
     },
 
@@ -576,6 +680,110 @@ window.MASAR_I18N = {
       viewPricing: "View packages",
       langAr: "العربية",
       langEn: "English"
+    },
+
+    offer: {
+      title: "Founding clients programme",
+      text: "We are building our first reference projects now, and we accept only {total} projects at the same published prices, with no fake discounts. In return you get real benefits, and we ask your permission to publish an honest case study after launch.",
+      perk1: "{days} extra days of technical support on top of your package",
+      perk2: "Scheduling priority and a review session after launch",
+      perk3: "Your name or results are published only with your written approval, and only with real numbers",
+      slots: "Seats available now: {left} of {total}",
+      full: "The current batch is full. Leave your request to join the waitlist.",
+      cta: "Request a seat"
+    },
+
+    demoUi: {
+      heroEyebrow: "Try it yourself",
+      heroLead: "Pick a scenario that looks like your business and watch the conversation become an organised request that reaches the right desk. These are interactive samples that explain how it works, not client work.",
+      badge: "نموذج تفاعلي حي — Interactive Sandbox",
+      badgeLive: "Live agent — sends your request to us",
+      tabsLabel: "Choose a scenario",
+      honestyTitle: "Full transparency",
+      honestyText: "We show no testimonials and no results that did not happen. What you see here is the mechanism itself: try it, then judge.",
+      bizLabel: "Personalised for {biz}",
+      noticeSandbox: "Interactive sandbox: try it freely with sample details. Nothing leaves your browser unless you choose “Send a real request” on the last step.",
+      noticeLive: "This is the live agent: when you confirm, your request reaches us and we get back to you.",
+      qReview: "All details are in. Check the summary beside you, then choose: a simulation inside your browser only, or a real request sent to Masar.",
+      sandboxConsent: "I understand this is an interactive demo, and I agree to send my details to Masar so they can contact me about this scenario.",
+      sandboxSubmit: "Send a real request to Masar",
+      simulateBtn: "Watch the simulation, send nothing",
+      simulating: "Running the simulation…",
+      simulateDone: "The simulation ran inside your browser only and nothing was sent. This is how the request would reach the team, with reference {ref}.",
+      simDoneTitle: "Simulation complete",
+      statusSim: "Simulation only",
+      wantThis: "I want this for my business",
+      tryAnother: "Try another scenario",
+      routedTo: "Routed to",
+      sheetTab: "Google Sheets tab",
+      source: "Traffic source",
+      sourceDirect: "Direct",
+      sandboxProgram: "Interactive sandbox: {name}",
+      general: {
+        tab: "Live agent",
+        title: "Talk to the Masar agent.",
+        lead: "Register your request step by step. It reaches us organised with a reference number, and we reply on WhatsApp or email."
+      }
+    },
+
+    presets: {
+      education: {
+        tab: "Education centres",
+        title: "Education centre: trial-class booking and enquiry routing.",
+        lead: "Parents and students book a trial class, while franchise enquiries are routed to a different desk automatically.",
+        persona: "Sample Academy",
+        greeting: "Welcome to {biz}. I am the intake agent, and I will help you book a trial class in a few short steps. Who are you?",
+        steps: {
+          audience: { q: "Who are you?", label: "Enquirer type" },
+          level: { q: "Which stage or programme suits you?", qAlt: "What kind of franchise interest do you have?", label: "Stage / interest" },
+          slot: { q: "When suits you for the trial class?", qAlt: "When suits you for a call from the partnerships desk?", label: "Preferred time" }
+        },
+        options: {
+          audience: { parent: "Parent", student: "Student", franchise: "Franchise / partnership enquiry" },
+          level: { primary: "Primary stage", prep: "Middle stage", secondary: "Secondary stage", courses: "Courses & languages", "f-open": "Open a new branch", "f-info": "Learn terms and costs" },
+          slot: { weekday: "Weekday evenings", weekend: "Weekends", online: "Online class", "call-am": "Morning call", "call-pm": "Evening call" }
+        },
+        hints: { audience: { franchise: "Goes to the partnerships desk instead of admissions" } },
+        routes: { admissions: "Admissions & registration desk", partnerships: "Partnerships & franchise desk" }
+      },
+      fitness: {
+        tab: "Fitness clubs",
+        title: "Fitness club: route ad clicks to the nearest branch.",
+        lead: "Every ad click ends with complete details and a known source, plus an instant alert to the right branch manager instead of lost messages.",
+        persona: "Sample Fitness Club",
+        greeting: "Welcome to {biz}! I am the joining agent, and in a few short steps I will route you to your nearest branch. What is your goal?",
+        steps: {
+          goal: { q: "What is your goal right now?", label: "Goal" },
+          branch: { q: "Choose your nearest branch.", label: "Branch" },
+          time: { q: "When should the branch manager call you?", label: "Call time" }
+        },
+        options: {
+          goal: { transformation: "Body transformation programme", challenge: "Monthly group challenge", membership: "Regular club membership" },
+          branch: { downtown: "Downtown branch", north: "North branch", west: "West branch" },
+          time: { morning: "Morning", afternoon: "Afternoon", evening: "Evening" }
+        },
+        hints: { goal: { transformation: "A coached follow-up programme", challenge: "A group challenge with a set duration" } },
+        routes: { manager: "{branch} manager" },
+        alertsTitle: "Instant alert to the branch manager"
+      },
+      branches: {
+        tab: "Multi-branch organisations",
+        title: "Multi-branch organisation: sort by country and branch.",
+        lead: "Every request gets a reference number and is logged automatically in the right tab instead of one crowded sheet.",
+        persona: "Sample Organisation",
+        greeting: "Welcome to {biz}. I am the intake agent, and I will route your request to the right branch. Which country are you in?",
+        steps: {
+          country: { q: "Which country are you in?", label: "Country" },
+          branch: { q: "Choose the branch nearest to you.", label: "Branch" },
+          kind: { q: "What kind of request is it?", label: "Request type" }
+        },
+        options: {
+          country: { eg: "Egypt", sa: "Saudi Arabia", ae: "United Arab Emirates" },
+          branch: { "eg-cairo": "Cairo", "eg-alex": "Alexandria", "sa-riyadh": "Riyadh", "sa-jeddah": "Jeddah", "ae-dubai": "Dubai", "ae-abudhabi": "Abu Dhabi" },
+          kind: { register: "New registration", info: "Service enquiry", support: "Support or follow-up" }
+        },
+        routes: { desk: "{branch} branch desk" }
+      }
     }
   }
 };
