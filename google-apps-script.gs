@@ -19,7 +19,7 @@ var CONFIG = {
   SHEET_NAME: "Leads",
 
   /** بريد الإدارة لاستقبال الإشعارات. يمكن وضع أكثر من بريد مفصول بفاصلة. */
-  NOTIFY_EMAILS: ["e.m.elhawary@gmail.com"],
+  NOTIFY_EMAILS: ["masar@code4zone.com"],
 
   /** اسم المرسل في رسائل البريد. */
   SENDER_NAME: "Masar Business Systems",
