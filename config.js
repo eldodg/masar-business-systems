@@ -18,7 +18,7 @@ window.MASAR_CONFIG = {
     /* رقم واتساب بالصيغة الدولية بدون + أو مسافات */
     whatsappNumber: "201111383748",
     phoneDisplay: "+20 111 138 3748",
-    email: "e.m.elhawary@gmail.com",
+    email: "masar@code4zone.com",
     locationAr: "خدمة عن بُعد لجميع أنحاء العالم",
     locationEn: "Remote delivery worldwide",
     hoursAr: "الأحد – الخميس، 9:00 ص – 6:00 م",
